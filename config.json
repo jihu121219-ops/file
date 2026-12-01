@@ -1,5 +1,5 @@
 {
-  "supabaseUrl": "https://YOUR-PROJECT.supabase.co",
-  "supabaseServiceRoleKey": "YOUR_SUPABASE_SERVICE_ROLE_KEY",
+  "supabaseUrl": "https://rilqsdehnkgslkhpoyzn.supabase.co/rest/v1/",
+  "supabaseServiceRoleKey": "sb_secret_A_zC3ie56ZkVfyuwzYwPzQ_DzYW2yXN",
   "supabaseBucket": "crux-files"
 }
