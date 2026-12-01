@@ -1,0 +1,16 @@
+CRUX — Render Free / No Login deployment checklist
+
+[ ] Create Supabase project
+[ ] Create Public Storage bucket: crux-files
+[ ] Copy Supabase Project URL and service_role key
+[ ] Configure config.json locally (do not commit populated secrets)
+[ ] Create Render Web Service from GitHub, Free plan
+[ ] Build: npm install && npm run build
+[ ] Start: npm run start
+[ ] Add Render Secret File: /etc/secrets/config.json
+[ ] Deploy
+[ ] Test anonymous multi-file upload, share link, individual download, ZIP download
+
+No Discord login or OAuth settings are needed.
+Render Free local disk is ephemeral; file data is stored in Supabase Storage.
+Limits: 100 files/share, 50 MB/file. Anonymous uploads have no account-based quotas.
